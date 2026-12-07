@@ -1,0 +1,222 @@
+[
+ {
+  "w_n": 0.0,
+  "w_d": 0.0,
+  "ILD@10": 0.269,
+  "subdomenii": 1.25,
+  "an_median": 2023.625,
+  "sub_mediana_citari": 0.4,
+  "relevanță_medie": 0.955,
+  "suprapunere_cu_TFIDF": 0.275,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.0,
+  "w_d": 0.25,
+  "ILD@10": 0.312,
+  "subdomenii": 2.917,
+  "an_median": 2023.5,
+  "sub_mediana_citari": 0.408,
+  "relevanță_medie": 0.943,
+  "suprapunere_cu_TFIDF": 0.258,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.0,
+  "w_d": 0.5,
+  "ILD@10": 0.424,
+  "subdomenii": 7.333,
+  "an_median": 2024.042,
+  "sub_mediana_citari": 0.417,
+  "relevanță_medie": 0.875,
+  "suprapunere_cu_TFIDF": 0.175,
+  "legatura_slaba": 0.008
+ },
+ {
+  "w_n": 0.0,
+  "w_d": 0.75,
+  "ILD@10": 0.538,
+  "subdomenii": 9.75,
+  "an_median": 2024.583,
+  "sub_mediana_citari": 0.508,
+  "relevanță_medie": 0.803,
+  "suprapunere_cu_TFIDF": 0.092,
+  "legatura_slaba": 0.133
+ },
+ {
+  "w_n": 0.0,
+  "w_d": 1.0,
+  "ILD@10": 0.563,
+  "subdomenii": 10.0,
+  "an_median": 2024.5,
+  "sub_mediana_citari": 0.483,
+  "relevanță_medie": 0.785,
+  "suprapunere_cu_TFIDF": 0.067,
+  "legatura_slaba": 0.192
+ },
+ {
+  "w_n": 0.15,
+  "w_d": 0.0,
+  "ILD@10": 0.268,
+  "subdomenii": 1.25,
+  "an_median": 2024.833,
+  "sub_mediana_citari": 0.667,
+  "relevanță_medie": 0.948,
+  "suprapunere_cu_TFIDF": 0.258,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.15,
+  "w_d": 0.25,
+  "ILD@10": 0.31,
+  "subdomenii": 2.833,
+  "an_median": 2024.875,
+  "sub_mediana_citari": 0.683,
+  "relevanță_medie": 0.937,
+  "suprapunere_cu_TFIDF": 0.233,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.15,
+  "w_d": 0.5,
+  "ILD@10": 0.46,
+  "subdomenii": 7.917,
+  "an_median": 2024.958,
+  "sub_mediana_citari": 0.675,
+  "relevanță_medie": 0.854,
+  "suprapunere_cu_TFIDF": 0.15,
+  "legatura_slaba": 0.033
+ },
+ {
+  "w_n": 0.15,
+  "w_d": 0.75,
+  "ILD@10": 0.548,
+  "subdomenii": 9.833,
+  "an_median": 2025.375,
+  "sub_mediana_citari": 0.708,
+  "relevanță_medie": 0.791,
+  "suprapunere_cu_TFIDF": 0.083,
+  "legatura_slaba": 0.183
+ },
+ {
+  "w_n": 0.15,
+  "w_d": 1.0,
+  "ILD@10": 0.566,
+  "subdomenii": 9.917,
+  "an_median": 2025.458,
+  "sub_mediana_citari": 0.7,
+  "relevanță_medie": 0.778,
+  "suprapunere_cu_TFIDF": 0.067,
+  "legatura_slaba": 0.208
+ },
+ {
+  "w_n": 0.3,
+  "w_d": 0.0,
+  "ILD@10": 0.275,
+  "subdomenii": 1.167,
+  "an_median": 2025.083,
+  "sub_mediana_citari": 0.8,
+  "relevanță_medie": 0.938,
+  "suprapunere_cu_TFIDF": 0.25,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.3,
+  "w_d": 0.25,
+  "ILD@10": 0.325,
+  "subdomenii": 2.833,
+  "an_median": 2025.25,
+  "sub_mediana_citari": 0.825,
+  "relevanță_medie": 0.925,
+  "suprapunere_cu_TFIDF": 0.192,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.3,
+  "w_d": 0.5,
+  "ILD@10": 0.479,
+  "subdomenii": 7.917,
+  "an_median": 2025.583,
+  "sub_mediana_citari": 0.858,
+  "relevanță_medie": 0.835,
+  "suprapunere_cu_TFIDF": 0.117,
+  "legatura_slaba": 0.075
+ },
+ {
+  "w_n": 0.3,
+  "w_d": 0.75,
+  "ILD@10": 0.547,
+  "subdomenii": 9.75,
+  "an_median": 2025.708,
+  "sub_mediana_citari": 0.85,
+  "relevanță_medie": 0.783,
+  "suprapunere_cu_TFIDF": 0.058,
+  "legatura_slaba": 0.183
+ },
+ {
+  "w_n": 0.3,
+  "w_d": 1.0,
+  "ILD@10": 0.572,
+  "subdomenii": 10.0,
+  "an_median": 2025.708,
+  "sub_mediana_citari": 0.842,
+  "relevanță_medie": 0.762,
+  "suprapunere_cu_TFIDF": 0.05,
+  "legatura_slaba": 0.25
+ },
+ {
+  "w_n": 0.5,
+  "w_d": 0.0,
+  "ILD@10": 0.288,
+  "subdomenii": 1.25,
+  "an_median": 2025.625,
+  "sub_mediana_citari": 0.908,
+  "relevanță_medie": 0.921,
+  "suprapunere_cu_TFIDF": 0.192,
+  "legatura_slaba": 0.0
+ },
+ {
+  "w_n": 0.5,
+  "w_d": 0.25,
+  "ILD@10": 0.349,
+  "subdomenii": 3.0,
+  "an_median": 2025.667,
+  "sub_mediana_citari": 0.933,
+  "relevanță_medie": 0.905,
+  "suprapunere_cu_TFIDF": 0.158,
+  "legatura_slaba": 0.008
+ },
+ {
+  "w_n": 0.5,
+  "w_d": 0.5,
+  "ILD@10": 0.493,
+  "subdomenii": 7.917,
+  "an_median": 2025.875,
+  "sub_mediana_citari": 0.958,
+  "relevanță_medie": 0.819,
+  "suprapunere_cu_TFIDF": 0.083,
+  "legatura_slaba": 0.092
+ },
+ {
+  "w_n": 0.5,
+  "w_d": 0.75,
+  "ILD@10": 0.547,
+  "subdomenii": 9.667,
+  "an_median": 2025.792,
+  "sub_mediana_citari": 0.942,
+  "relevanță_medie": 0.774,
+  "suprapunere_cu_TFIDF": 0.058,
+  "legatura_slaba": 0.192
+ },
+ {
+  "w_n": 0.5,
+  "w_d": 1.0,
+  "ILD@10": 0.572,
+  "subdomenii": 10.0,
+  "an_median": 2025.833,
+  "sub_mediana_citari": 0.925,
+  "relevanță_medie": 0.756,
+  "suprapunere_cu_TFIDF": 0.042,
+  "legatura_slaba": 0.283
+ }
+]

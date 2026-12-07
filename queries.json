@@ -1,0 +1,215 @@
+{
+ "_note": "30 de interogări: pe temă 5 în text liber + 5 pornind de la un articol. 12 de dezvoltare (dev) pentru reglaje, 18 de test rulate o singură dată după înghețarea setărilor.",
+ "queries": [
+  {
+   "id": "M1",
+   "theme": "xai_methods",
+   "split": "dev",
+   "type": "text",
+   "text": "evaluating the faithfulness of feature attribution explanations"
+  },
+  {
+   "id": "M2",
+   "theme": "xai_methods",
+   "split": "dev",
+   "type": "text",
+   "text": "counterfactual explanations for machine learning classifiers"
+  },
+  {
+   "id": "M3",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "text",
+   "text": "SHAP explanations for tree ensemble models"
+  },
+  {
+   "id": "M4",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "text",
+   "text": "concept-based explanations for deep neural networks"
+  },
+  {
+   "id": "M5",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "text",
+   "text": "saliency maps for vision transformers"
+  },
+  {
+   "id": "M6",
+   "theme": "xai_methods",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "A Unified Approach to Interpreting Model Predictions"
+  },
+  {
+   "id": "M7",
+   "theme": "xai_methods",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "Sanity Checks for Saliency Maps"
+  },
+  {
+   "id": "M8",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Why Should I Trust You?: Explaining the Predictions of Any Classifier"
+  },
+  {
+   "id": "M9",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization"
+  },
+  {
+   "id": "M10",
+   "theme": "xai_methods",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Axiomatic Attribution for Deep Networks"
+  },
+  {
+   "id": "D1",
+   "theme": "xai_medical",
+   "split": "dev",
+   "type": "text",
+   "text": "explainable deep learning for chest X-ray diagnosis"
+  },
+  {
+   "id": "D2",
+   "theme": "xai_medical",
+   "split": "dev",
+   "type": "text",
+   "text": "do clinicians trust explanations of AI predictions"
+  },
+  {
+   "id": "D3",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "text",
+   "text": "interpretable models for ICU mortality prediction"
+  },
+  {
+   "id": "D4",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "text",
+   "text": "Grad-CAM heatmaps for skin lesion classification"
+  },
+  {
+   "id": "D5",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "text",
+   "text": "explainable machine learning for Alzheimer's disease detection"
+  },
+  {
+   "id": "D6",
+   "theme": "xai_medical",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "Explainability for artificial intelligence in healthcare: a multidisciplinary perspective"
+  },
+  {
+   "id": "D7",
+   "theme": "xai_medical",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "The false hope of current approaches to explainable artificial intelligence in health care"
+  },
+  {
+   "id": "D8",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "What do we need to build explainable AI systems for the medical domain?"
+  },
+  {
+   "id": "D9",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Causability and explainability of artificial intelligence in medicine"
+  },
+  {
+   "id": "D10",
+   "theme": "xai_medical",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Explainable artificial intelligence (XAI) in deep learning-based medical image analysis"
+  },
+  {
+   "id": "U1",
+   "theme": "xai_user",
+   "split": "dev",
+   "type": "text",
+   "text": "how explanations affect user trust in AI decisions"
+  },
+  {
+   "id": "U2",
+   "theme": "xai_user",
+   "split": "dev",
+   "type": "text",
+   "text": "overreliance on AI recommendations when explanations are shown"
+  },
+  {
+   "id": "U3",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "text",
+   "text": "evaluating explanations with user studies"
+  },
+  {
+   "id": "U4",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "text",
+   "text": "explanations for non-expert end users"
+  },
+  {
+   "id": "U5",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "text",
+   "text": "interactive explanation interfaces"
+  },
+  {
+   "id": "U6",
+   "theme": "xai_user",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "Manipulating and Measuring Model Interpretability"
+  },
+  {
+   "id": "U7",
+   "theme": "xai_user",
+   "split": "dev",
+   "type": "seed",
+   "seed_title": "Questioning the AI: Informing Design Practices for Explainable AI User Experiences"
+  },
+  {
+   "id": "U8",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Designing Theory-Driven User-Centric Explainable AI"
+  },
+  {
+   "id": "U9",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance"
+  },
+  {
+   "id": "U10",
+   "theme": "xai_user",
+   "split": "test",
+   "type": "seed",
+   "seed_title": "Metrics for Explainable AI: Challenges and Prospects"
+  }
+ ]
+}

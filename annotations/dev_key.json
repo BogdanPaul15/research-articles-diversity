@@ -1,0 +1,3212 @@
+{
+ "12b8004b": {
+  "query": "M1",
+  "openalex_id": "W4399206229",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    8
+   ],
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "99329d7d": {
+  "query": "M1",
+  "openalex_id": "W4388038070",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "8f311cee": {
+  "query": "M1",
+  "openalex_id": "W4416236491",
+  "from": [
+   [
+    "tfidf",
+    3
+   ],
+   [
+    "semantic",
+    3
+   ],
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "59cd01a4": {
+  "query": "M1",
+  "openalex_id": "W3110765014",
+  "from": [
+   [
+    "tfidf",
+    4
+   ],
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "c0422f66": {
+  "query": "M1",
+  "openalex_id": "W4386044644",
+  "from": [
+   [
+    "tfidf",
+    5
+   ],
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "819dcd18": {
+  "query": "M1",
+  "openalex_id": "W4309955244",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "c3584afc": {
+  "query": "M1",
+  "openalex_id": "W7223142234",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "32b319bb": {
+  "query": "M1",
+  "openalex_id": "W7110930590",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "183c4fac": {
+  "query": "M1",
+  "openalex_id": "W4408742984",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "42939478": {
+  "query": "M1",
+  "openalex_id": "W4412573039",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "eae5aa63": {
+  "query": "M1",
+  "openalex_id": "W4413763863",
+  "from": [
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "4be4ab24": {
+  "query": "M1",
+  "openalex_id": "W3174857503",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "f9bb668c": {
+  "query": "M1",
+  "openalex_id": "W7154974115",
+  "from": [
+   [
+    "semantic",
+    7
+   ],
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "c27b2ae8": {
+  "query": "M1",
+  "openalex_id": "W4410980697",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "fcb9fd89": {
+  "query": "M1",
+  "openalex_id": "W2987200109",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "8089dfb9": {
+  "query": "M1",
+  "openalex_id": "W7154597782",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "3f502cb2": {
+  "query": "M1",
+  "openalex_id": "W7233798403",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "3583d49e": {
+  "query": "M1",
+  "openalex_id": "W7166257095",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "ffee294d": {
+  "query": "M1",
+  "openalex_id": "W7241944034",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "e7aa52a4": {
+  "query": "M1",
+  "openalex_id": "W4391801071",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "5820656e": {
+  "query": "M1",
+  "openalex_id": "W7126219363",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "49ac4be5": {
+  "query": "M2",
+  "openalex_id": "W4392596747",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "aa6a9845": {
+  "query": "M2",
+  "openalex_id": "W2994363832",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "3b1131a2": {
+  "query": "M2",
+  "openalex_id": "W4415287405",
+  "from": [
+   [
+    "tfidf",
+    3
+   ],
+   [
+    "semantic",
+    10
+   ],
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "05d25ed2": {
+  "query": "M2",
+  "openalex_id": "W3187709298",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "d5627c3d": {
+  "query": "M2",
+  "openalex_id": "W4388767362",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "c832f107": {
+  "query": "M2",
+  "openalex_id": "W4405646598",
+  "from": [
+   [
+    "tfidf",
+    6
+   ],
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "ad2a8991": {
+  "query": "M2",
+  "openalex_id": "W4287186718",
+  "from": [
+   [
+    "tfidf",
+    7
+   ],
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "f87edb1b": {
+  "query": "M2",
+  "openalex_id": "W4386171822",
+  "from": [
+   [
+    "tfidf",
+    8
+   ],
+   [
+    "semantic",
+    2
+   ],
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "de151503": {
+  "query": "M2",
+  "openalex_id": "W4302287605",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "0934d2d8": {
+  "query": "M2",
+  "openalex_id": "W4328113972",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "bbb7dd78": {
+  "query": "M2",
+  "openalex_id": "W4399858197",
+  "from": [
+   [
+    "semantic",
+    4
+   ],
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "9b8c7843": {
+  "query": "M2",
+  "openalex_id": "W4391897126",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "83ecacce": {
+  "query": "M2",
+  "openalex_id": "W4403747493",
+  "from": [
+   [
+    "semantic",
+    7
+   ],
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "132d6ba6": {
+  "query": "M2",
+  "openalex_id": "W4393951436",
+  "from": [
+   [
+    "semantic",
+    8
+   ],
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "4c5123c4": {
+  "query": "M2",
+  "openalex_id": "W4285138359",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "87185e53": {
+  "query": "M2",
+  "openalex_id": "W4221144729",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "2c371994": {
+  "query": "M2",
+  "openalex_id": "W7154597782",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "aaf6a842": {
+  "query": "M2",
+  "openalex_id": "W4409990944",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "fe414062": {
+  "query": "M6",
+  "openalex_id": "W2549603914",
+  "from": [
+   [
+    "tfidf",
+    1
+   ]
+  ]
+ },
+ "57a0ae61": {
+  "query": "M6",
+  "openalex_id": "W4405193613",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "eab21f6e": {
+  "query": "M6",
+  "openalex_id": "W2787070805",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "f4e6e634": {
+  "query": "M6",
+  "openalex_id": "W4413872723",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "a7c68e24": {
+  "query": "M6",
+  "openalex_id": "W4226065182",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "fab8938b": {
+  "query": "M6",
+  "openalex_id": "W2662684858",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "8cc5b469": {
+  "query": "M6",
+  "openalex_id": "W4225117847",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "0f6ba1fd": {
+  "query": "M6",
+  "openalex_id": "W3154992862",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "682d4d4d": {
+  "query": "M6",
+  "openalex_id": "W4389217520",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "72e6d9e1": {
+  "query": "M6",
+  "openalex_id": "W4410218817",
+  "from": [
+   [
+    "tfidf",
+    10
+   ],
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "abbd8c47": {
+  "query": "M6",
+  "openalex_id": "W4406328136",
+  "from": [
+   [
+    "semantic",
+    1
+   ]
+  ]
+ },
+ "28644c73": {
+  "query": "M6",
+  "openalex_id": "W4403845965",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "03dfa141": {
+  "query": "M6",
+  "openalex_id": "W4390604658",
+  "from": [
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "041756bc": {
+  "query": "M6",
+  "openalex_id": "W4411547183",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "93d36d6b": {
+  "query": "M6",
+  "openalex_id": "W4416424552",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "c32bfc60": {
+  "query": "M6",
+  "openalex_id": "W7220012099",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "306266d7": {
+  "query": "M6",
+  "openalex_id": "W7169734479",
+  "from": [
+   [
+    "semantic",
+    8
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "637f132d": {
+  "query": "M6",
+  "openalex_id": "W7162781836",
+  "from": [
+   [
+    "semantic",
+    9
+   ],
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "a0cbb2cb": {
+  "query": "M6",
+  "openalex_id": "W4394570895",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "c5b7a93b": {
+  "query": "M6",
+  "openalex_id": "W4411067357",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "e3746b93": {
+  "query": "M6",
+  "openalex_id": "W7167510906",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "b6a04b27": {
+  "query": "M6",
+  "openalex_id": "W4411491804",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "88b37301": {
+  "query": "M6",
+  "openalex_id": "W7144007630",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "590406bb": {
+  "query": "M6",
+  "openalex_id": "W4410998546",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "383628da": {
+  "query": "M6",
+  "openalex_id": "W7140358334",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "1ab5b167": {
+  "query": "M6",
+  "openalex_id": "W7222453838",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "845dc868": {
+  "query": "M6",
+  "openalex_id": "W4410593816",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "145a0850": {
+  "query": "M7",
+  "openalex_id": "W2969599988",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "99f7b6fb": {
+  "query": "M7",
+  "openalex_id": "W4304083970",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "34c40b89": {
+  "query": "M7",
+  "openalex_id": "W4401418968",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "c8772239": {
+  "query": "M7",
+  "openalex_id": "W2990831699",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "03de9a72": {
+  "query": "M7",
+  "openalex_id": "W4388184341",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "3614a25b": {
+  "query": "M7",
+  "openalex_id": "W3094490561",
+  "from": [
+   [
+    "tfidf",
+    6
+   ],
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "d3384583": {
+  "query": "M7",
+  "openalex_id": "W4388489975",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "dce635f9": {
+  "query": "M7",
+  "openalex_id": "W4390467886",
+  "from": [
+   [
+    "tfidf",
+    8
+   ],
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "c2b15c33": {
+  "query": "M7",
+  "openalex_id": "W4404120778",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "a6cc9e66": {
+  "query": "M7",
+  "openalex_id": "W3176450517",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "87f2ea47": {
+  "query": "M7",
+  "openalex_id": "W4404089385",
+  "from": [
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "fb6c3e21": {
+  "query": "M7",
+  "openalex_id": "W2969316698",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "529b3aff": {
+  "query": "M7",
+  "openalex_id": "W4296007563",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "56849dbe": {
+  "query": "M7",
+  "openalex_id": "W3205696670",
+  "from": [
+   [
+    "semantic",
+    5
+   ],
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "28ddd88f": {
+  "query": "M7",
+  "openalex_id": "W4389708046",
+  "from": [
+   [
+    "semantic",
+    6
+   ],
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "f99cc5c8": {
+  "query": "M7",
+  "openalex_id": "W4399922062",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "4f4f2b31": {
+  "query": "M7",
+  "openalex_id": "W4312416562",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "66e5b382": {
+  "query": "M7",
+  "openalex_id": "W1772076007",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "45d24863": {
+  "query": "M7",
+  "openalex_id": "W7172493534",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "b7bea9c7": {
+  "query": "M7",
+  "openalex_id": "W7224094012",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "dcc1f282": {
+  "query": "M7",
+  "openalex_id": "W4292689088",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "b1f074fd": {
+  "query": "M7",
+  "openalex_id": "W7117988889",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "2c12ea73": {
+  "query": "M7",
+  "openalex_id": "W7165029285",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "43c8f27b": {
+  "query": "M7",
+  "openalex_id": "W4413109693",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "344dd297": {
+  "query": "D1",
+  "openalex_id": "W7204665895",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    5
+   ],
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "cbf9bb27": {
+  "query": "D1",
+  "openalex_id": "W7139101541",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "1862e2e3": {
+  "query": "D1",
+  "openalex_id": "W4396596591",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "0f81c385": {
+  "query": "D1",
+  "openalex_id": "W7125130526",
+  "from": [
+   [
+    "tfidf",
+    4
+   ],
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "41b914f3": {
+  "query": "D1",
+  "openalex_id": "W7214917658",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "5d7db7a8": {
+  "query": "D1",
+  "openalex_id": "W7129591787",
+  "from": [
+   [
+    "tfidf",
+    6
+   ],
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "c2440644": {
+  "query": "D1",
+  "openalex_id": "W4401064192",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "b6564ca1": {
+  "query": "D1",
+  "openalex_id": "W3100981678",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "cd6fd04e": {
+  "query": "D1",
+  "openalex_id": "W3207549851",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "a78058a3": {
+  "query": "D1",
+  "openalex_id": "W7159831913",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "b2f49d49": {
+  "query": "D1",
+  "openalex_id": "W4410855489",
+  "from": [
+   [
+    "semantic",
+    2
+   ],
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "41ecd6e0": {
+  "query": "D1",
+  "openalex_id": "W7168860348",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "05cc70f9": {
+  "query": "D1",
+  "openalex_id": "W7214585432",
+  "from": [
+   [
+    "semantic",
+    4
+   ],
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "b49f3b68": {
+  "query": "D1",
+  "openalex_id": "W4283785793",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "75943640": {
+  "query": "D1",
+  "openalex_id": "W7165006177",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "298b7364": {
+  "query": "D1",
+  "openalex_id": "W4308311931",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "da100746": {
+  "query": "D1",
+  "openalex_id": "W7214563739",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "7d3ecae0": {
+  "query": "D1",
+  "openalex_id": "W7214100141",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "ebf4eec9": {
+  "query": "D1",
+  "openalex_id": "W7125925602",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "ec2e5aa4": {
+  "query": "D1",
+  "openalex_id": "W7163019598",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "4158038e": {
+  "query": "D1",
+  "openalex_id": "W7128496926",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "a937e899": {
+  "query": "D1",
+  "openalex_id": "W7160953858",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "a3a76433": {
+  "query": "D1",
+  "openalex_id": "W7160725721",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "53d54538": {
+  "query": "D2",
+  "openalex_id": "W4411669435",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "9be10acc": {
+  "query": "D2",
+  "openalex_id": "W4403914562",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "ce8cec37": {
+  "query": "D2",
+  "openalex_id": "W2944218525",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "35bfda6b": {
+  "query": "D2",
+  "openalex_id": "W4361019428",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "48575212": {
+  "query": "D2",
+  "openalex_id": "W4412598023",
+  "from": [
+   [
+    "tfidf",
+    5
+   ],
+   [
+    "semantic",
+    1
+   ]
+  ]
+ },
+ "a312b58a": {
+  "query": "D2",
+  "openalex_id": "W4387344906",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "56ff8180": {
+  "query": "D2",
+  "openalex_id": "W7155684554",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "bdf6701a": {
+  "query": "D2",
+  "openalex_id": "W4411956909",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "faafb0bc": {
+  "query": "D2",
+  "openalex_id": "W7203939102",
+  "from": [
+   [
+    "tfidf",
+    9
+   ],
+   [
+    "semantic",
+    3
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "208f1b6c": {
+  "query": "D2",
+  "openalex_id": "W4220693086",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "4e1a2f90": {
+  "query": "D2",
+  "openalex_id": "W4402492681",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "0c193781": {
+  "query": "D2",
+  "openalex_id": "W4415199724",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "258b60a0": {
+  "query": "D2",
+  "openalex_id": "W4283521686",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "b4245673": {
+  "query": "D2",
+  "openalex_id": "W7203455596",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "bcf0eb2b": {
+  "query": "D2",
+  "openalex_id": "W3177656442",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "a284fccf": {
+  "query": "D2",
+  "openalex_id": "W4406106859",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "9be82cdb": {
+  "query": "D2",
+  "openalex_id": "W7128391447",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "f7828da4": {
+  "query": "D2",
+  "openalex_id": "W7170613441",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "db80f856": {
+  "query": "D2",
+  "openalex_id": "W7225086179",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "ebf67961": {
+  "query": "D2",
+  "openalex_id": "W7119108549",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "5775fdb6": {
+  "query": "D2",
+  "openalex_id": "W4410917377",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "6c4070d8": {
+  "query": "D2",
+  "openalex_id": "W7225909570",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "26725249": {
+  "query": "D2",
+  "openalex_id": "W7127278855",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "751b9490": {
+  "query": "D2",
+  "openalex_id": "W7236789038",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "7ace5277": {
+  "query": "D2",
+  "openalex_id": "W7135040503",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "08aa11fd": {
+  "query": "D6",
+  "openalex_id": "W7234652344",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "e9233060": {
+  "query": "D6",
+  "openalex_id": "W7170039765",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "17cc2f24": {
+  "query": "D6",
+  "openalex_id": "W4402524908",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "5509fb3e": {
+  "query": "D6",
+  "openalex_id": "W4415834336",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "d1b29683": {
+  "query": "D6",
+  "openalex_id": "W7215649576",
+  "from": [
+   [
+    "tfidf",
+    5
+   ],
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "acf54d3f": {
+  "query": "D6",
+  "openalex_id": "W4416259413",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "050672d5": {
+  "query": "D6",
+  "openalex_id": "W4409072282",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "6ccb1593": {
+  "query": "D6",
+  "openalex_id": "W4319069695",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "3409bf5a": {
+  "query": "D6",
+  "openalex_id": "W7130548212",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "bec6e437": {
+  "query": "D6",
+  "openalex_id": "W7203694610",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "89a37d37": {
+  "query": "D6",
+  "openalex_id": "W4416935310",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "37443ed0": {
+  "query": "D6",
+  "openalex_id": "W7160271573",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "085aa15c": {
+  "query": "D6",
+  "openalex_id": "W4313897297",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "3873461c": {
+  "query": "D6",
+  "openalex_id": "W7160852799",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "b7248782": {
+  "query": "D6",
+  "openalex_id": "W4390847668",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "bb6644b5": {
+  "query": "D6",
+  "openalex_id": "W3209901185",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "ef462c8c": {
+  "query": "D6",
+  "openalex_id": "W4311675688",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "306c1f46": {
+  "query": "D6",
+  "openalex_id": "W7204665895",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "58560ac2": {
+  "query": "D6",
+  "openalex_id": "W7220414831",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "c193d48e": {
+  "query": "D6",
+  "openalex_id": "W4405826568",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "7655f0f6": {
+  "query": "D6",
+  "openalex_id": "W7242727657",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "8b592136": {
+  "query": "D6",
+  "openalex_id": "W4410917377",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "c84bcfcd": {
+  "query": "D6",
+  "openalex_id": "W4379470753",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "99fe2057": {
+  "query": "D6",
+  "openalex_id": "W7220009383",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "6f847eaf": {
+  "query": "D6",
+  "openalex_id": "W7167394390",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "24303a33": {
+  "query": "D6",
+  "openalex_id": "W7160317821",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "3f0dbc3c": {
+  "query": "D7",
+  "openalex_id": "W7204954326",
+  "from": [
+   [
+    "tfidf",
+    1
+   ]
+  ]
+ },
+ "d9f10fa0": {
+  "query": "D7",
+  "openalex_id": "W7218003827",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "ad08f096": {
+  "query": "D7",
+  "openalex_id": "W4414658653",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "66ebe5cf": {
+  "query": "D7",
+  "openalex_id": "W7225596104",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "ded4319a": {
+  "query": "D7",
+  "openalex_id": "W7161034785",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "2ec6a973": {
+  "query": "D7",
+  "openalex_id": "W4412619798",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "992df2db": {
+  "query": "D7",
+  "openalex_id": "W4386556015",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "2ef5bca6": {
+  "query": "D7",
+  "openalex_id": "W4410542062",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "31a8ee2a": {
+  "query": "D7",
+  "openalex_id": "W7203455596",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "21164bea": {
+  "query": "D7",
+  "openalex_id": "W4200630041",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "9dc81ff5": {
+  "query": "D7",
+  "openalex_id": "W7160271573",
+  "from": [
+   [
+    "semantic",
+    1
+   ]
+  ]
+ },
+ "7b5318b9": {
+  "query": "D7",
+  "openalex_id": "W7170039765",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "af5277e3": {
+  "query": "D7",
+  "openalex_id": "W4404314797",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "1eb8d755": {
+  "query": "D7",
+  "openalex_id": "W7160852799",
+  "from": [
+   [
+    "semantic",
+    4
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "2af9c417": {
+  "query": "D7",
+  "openalex_id": "W3105107900",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "cac63297": {
+  "query": "D7",
+  "openalex_id": "W7160064334",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "ba471a92": {
+  "query": "D7",
+  "openalex_id": "W4416935310",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "9e4875ac": {
+  "query": "D7",
+  "openalex_id": "W4417071334",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "07889c97": {
+  "query": "D7",
+  "openalex_id": "W3109650690",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "28c00bb2": {
+  "query": "D7",
+  "openalex_id": "W4416054226",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "03e9b175": {
+  "query": "D7",
+  "openalex_id": "W7236789038",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "a3944bb0": {
+  "query": "D7",
+  "openalex_id": "W4412741342",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "399d48c0": {
+  "query": "D7",
+  "openalex_id": "W7242727657",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "87e08e64": {
+  "query": "D7",
+  "openalex_id": "W7204665895",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "654de4a8": {
+  "query": "D7",
+  "openalex_id": "W7236595418",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "e1a97e70": {
+  "query": "D7",
+  "openalex_id": "W4410184864",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "d416c94a": {
+  "query": "D7",
+  "openalex_id": "W7160317821",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "942ea825": {
+  "query": "D7",
+  "openalex_id": "W7242607737",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "ebede514": {
+  "query": "D7",
+  "openalex_id": "W7127278855",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "a08dde89": {
+  "query": "U1",
+  "openalex_id": "W4388499385",
+  "from": [
+   [
+    "tfidf",
+    1
+   ]
+  ]
+ },
+ "c48a8de2": {
+  "query": "U1",
+  "openalex_id": "W7167785555",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "c2361a0f": {
+  "query": "U1",
+  "openalex_id": "W7217491326",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "90184dce": {
+  "query": "U1",
+  "openalex_id": "W7163881510",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "fcf0fbf1": {
+  "query": "U1",
+  "openalex_id": "W7154368125",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "c3b3fc18": {
+  "query": "U1",
+  "openalex_id": "W4283076847",
+  "from": [
+   [
+    "tfidf",
+    6
+   ],
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "9a6fea17": {
+  "query": "U1",
+  "openalex_id": "W4404172412",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "5a7f28b0": {
+  "query": "U1",
+  "openalex_id": "W3124245734",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "5b098a7a": {
+  "query": "U1",
+  "openalex_id": "W7160211415",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "b8a4e459": {
+  "query": "U1",
+  "openalex_id": "W4417249317",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "e7a40d59": {
+  "query": "U1",
+  "openalex_id": "W4220693086",
+  "from": [
+   [
+    "semantic",
+    1
+   ]
+  ]
+ },
+ "dd6d3ee7": {
+  "query": "U1",
+  "openalex_id": "W4388040162",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "69e11b1f": {
+  "query": "U1",
+  "openalex_id": "W4384524844",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "2a6220e0": {
+  "query": "U1",
+  "openalex_id": "W4406186384",
+  "from": [
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "9a2e6bc0": {
+  "query": "U1",
+  "openalex_id": "W4415194531",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "fb2d9961": {
+  "query": "U1",
+  "openalex_id": "W4210259908",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "01cb018e": {
+  "query": "U1",
+  "openalex_id": "W4415885365",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "0c589931": {
+  "query": "U1",
+  "openalex_id": "W4409426170",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "74a7414d": {
+  "query": "U1",
+  "openalex_id": "W7214706093",
+  "from": [
+   [
+    "semantic",
+    9
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "bcbc6c1d": {
+  "query": "U1",
+  "openalex_id": "W7216613036",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "4578ec41": {
+  "query": "U1",
+  "openalex_id": "W7225086179",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "c5250bf2": {
+  "query": "U1",
+  "openalex_id": "W7165077417",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "348ebc50": {
+  "query": "U1",
+  "openalex_id": "W7162514958",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "23895af4": {
+  "query": "U1",
+  "openalex_id": "W4404172855",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "1c078bab": {
+  "query": "U1",
+  "openalex_id": "W7214078337",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "4e83e7b5": {
+  "query": "U1",
+  "openalex_id": "W7128391447",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "60275e7d": {
+  "query": "U1",
+  "openalex_id": "W7223678641",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "3c4046bc": {
+  "query": "U1",
+  "openalex_id": "W7167419016",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "eca4436d": {
+  "query": "U2",
+  "openalex_id": "W4410513150",
+  "from": [
+   [
+    "tfidf",
+    1
+   ],
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "2cbe27dd": {
+  "query": "U2",
+  "openalex_id": "W4366003124",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "c8d5ea44": {
+  "query": "U2",
+  "openalex_id": "W4387344906",
+  "from": [
+   [
+    "tfidf",
+    3
+   ],
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "d6afdb08": {
+  "query": "U2",
+  "openalex_id": "W4389486314",
+  "from": [
+   [
+    "tfidf",
+    4
+   ],
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "f368de40": {
+  "query": "U2",
+  "openalex_id": "W4416288209",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "f5fd5562": {
+  "query": "U2",
+  "openalex_id": "W3103536874",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "97659537": {
+  "query": "U2",
+  "openalex_id": "W4400374192",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "5b5a72a2": {
+  "query": "U2",
+  "openalex_id": "W7171538013",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "ec15a001": {
+  "query": "U2",
+  "openalex_id": "W7239352030",
+  "from": [
+   [
+    "tfidf",
+    9
+   ],
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "c4f3cd85": {
+  "query": "U2",
+  "openalex_id": "W4385895991",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "b5ad0e65": {
+  "query": "U2",
+  "openalex_id": "W7165747255",
+  "from": [
+   [
+    "semantic",
+    2
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "bdabbb69": {
+  "query": "U2",
+  "openalex_id": "W4388040162",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "f3f5d2f6": {
+  "query": "U2",
+  "openalex_id": "W4225117847",
+  "from": [
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "cdeff55e": {
+  "query": "U2",
+  "openalex_id": "W3037634279",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "9ef25234": {
+  "query": "U2",
+  "openalex_id": "W4415194531",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "3fcd207d": {
+  "query": "U2",
+  "openalex_id": "W7118985982",
+  "from": [
+   [
+    "semantic",
+    9
+   ],
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "9e3caaab": {
+  "query": "U2",
+  "openalex_id": "W4410362552",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "cd175514": {
+  "query": "U2",
+  "openalex_id": "W7170613441",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "a838f6bf": {
+  "query": "U2",
+  "openalex_id": "W7242607737",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "b85e53db": {
+  "query": "U2",
+  "openalex_id": "W7154597782",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "09d96daf": {
+  "query": "U2",
+  "openalex_id": "W4206802938",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "853b6250": {
+  "query": "U2",
+  "openalex_id": "W7168032358",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "3f7f028e": {
+  "query": "U6",
+  "openalex_id": "W7237187141",
+  "from": [
+   [
+    "tfidf",
+    1
+   ]
+  ]
+ },
+ "880a1a4f": {
+  "query": "U6",
+  "openalex_id": "W4399890926",
+  "from": [
+   [
+    "tfidf",
+    2
+   ]
+  ]
+ },
+ "65b2ff57": {
+  "query": "U6",
+  "openalex_id": "W7165516051",
+  "from": [
+   [
+    "tfidf",
+    3
+   ]
+  ]
+ },
+ "f4221980": {
+  "query": "U6",
+  "openalex_id": "W7220693060",
+  "from": [
+   [
+    "tfidf",
+    4
+   ]
+  ]
+ },
+ "4c658c40": {
+  "query": "U6",
+  "openalex_id": "W3026235644",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "c0792d8a": {
+  "query": "U6",
+  "openalex_id": "W7169734479",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "9620c46a": {
+  "query": "U6",
+  "openalex_id": "W7165476314",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "8af637f8": {
+  "query": "U6",
+  "openalex_id": "W4383065806",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "5a7c8c50": {
+  "query": "U6",
+  "openalex_id": "W4404886489",
+  "from": [
+   [
+    "tfidf",
+    9
+   ]
+  ]
+ },
+ "d10b92ea": {
+  "query": "U6",
+  "openalex_id": "W7235804793",
+  "from": [
+   [
+    "tfidf",
+    10
+   ]
+  ]
+ },
+ "d61ed569": {
+  "query": "U6",
+  "openalex_id": "W7167911591",
+  "from": [
+   [
+    "semantic",
+    1
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "96dd0b11": {
+  "query": "U6",
+  "openalex_id": "W3043865406",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "a1bf5a6a": {
+  "query": "U6",
+  "openalex_id": "W2420245003",
+  "from": [
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "529267f2": {
+  "query": "U6",
+  "openalex_id": "W2785327160",
+  "from": [
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "3e5a325f": {
+  "query": "U6",
+  "openalex_id": "W4283068826",
+  "from": [
+   [
+    "semantic",
+    5
+   ]
+  ]
+ },
+ "20105b61": {
+  "query": "U6",
+  "openalex_id": "W2910705748",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "da79d61f": {
+  "query": "U6",
+  "openalex_id": "W2895118614",
+  "from": [
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "29aefd44": {
+  "query": "U6",
+  "openalex_id": "W2951501516",
+  "from": [
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "45d268ac": {
+  "query": "U6",
+  "openalex_id": "W2549603914",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "ebea34f6": {
+  "query": "U6",
+  "openalex_id": "W7220233595",
+  "from": [
+   [
+    "semantic",
+    10
+   ],
+   [
+    "system",
+    10
+   ]
+  ]
+ },
+ "45e014a3": {
+  "query": "U6",
+  "openalex_id": "W7221788070",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "fe73f677": {
+  "query": "U6",
+  "openalex_id": "W7164656324",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "da7b1ade": {
+  "query": "U6",
+  "openalex_id": "W7236747259",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "6bb84624": {
+  "query": "U6",
+  "openalex_id": "W4410593816",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "b2faa4d5": {
+  "query": "U6",
+  "openalex_id": "W7210262247",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "6e67bdb1": {
+  "query": "U6",
+  "openalex_id": "W7204108368",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "3e2f3f16": {
+  "query": "U6",
+  "openalex_id": "W4408875966",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "0c44e50b": {
+  "query": "U6",
+  "openalex_id": "W4404944929",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "c41cbe99": {
+  "query": "U7",
+  "openalex_id": "W4287921780",
+  "from": [
+   [
+    "tfidf",
+    1
+   ]
+  ]
+ },
+ "5dc47710": {
+  "query": "U7",
+  "openalex_id": "W3146248196",
+  "from": [
+   [
+    "tfidf",
+    2
+   ],
+   [
+    "semantic",
+    1
+   ]
+  ]
+ },
+ "14030d0c": {
+  "query": "U7",
+  "openalex_id": "W4404318101",
+  "from": [
+   [
+    "tfidf",
+    3
+   ],
+   [
+    "semantic",
+    4
+   ]
+  ]
+ },
+ "5f83b728": {
+  "query": "U7",
+  "openalex_id": "W4415304738",
+  "from": [
+   [
+    "tfidf",
+    4
+   ],
+   [
+    "semantic",
+    8
+   ]
+  ]
+ },
+ "bc219fc0": {
+  "query": "U7",
+  "openalex_id": "W4415620636",
+  "from": [
+   [
+    "tfidf",
+    5
+   ]
+  ]
+ },
+ "0a32c721": {
+  "query": "U7",
+  "openalex_id": "W4403784742",
+  "from": [
+   [
+    "tfidf",
+    6
+   ]
+  ]
+ },
+ "557b57a4": {
+  "query": "U7",
+  "openalex_id": "W4392736442",
+  "from": [
+   [
+    "tfidf",
+    7
+   ]
+  ]
+ },
+ "04e8c8dd": {
+  "query": "U7",
+  "openalex_id": "W3201204747",
+  "from": [
+   [
+    "tfidf",
+    8
+   ]
+  ]
+ },
+ "9b8f9ceb": {
+  "query": "U7",
+  "openalex_id": "W4414606941",
+  "from": [
+   [
+    "tfidf",
+    9
+   ],
+   [
+    "semantic",
+    3
+   ]
+  ]
+ },
+ "3d235ce2": {
+  "query": "U7",
+  "openalex_id": "W4315701371",
+  "from": [
+   [
+    "tfidf",
+    10
+   ],
+   [
+    "semantic",
+    7
+   ]
+  ]
+ },
+ "31698170": {
+  "query": "U7",
+  "openalex_id": "W4396218845",
+  "from": [
+   [
+    "semantic",
+    2
+   ]
+  ]
+ },
+ "b6a91379": {
+  "query": "U7",
+  "openalex_id": "W4417537908",
+  "from": [
+   [
+    "semantic",
+    5
+   ],
+   [
+    "system",
+    1
+   ]
+  ]
+ },
+ "66ff5215": {
+  "query": "U7",
+  "openalex_id": "W3128976310",
+  "from": [
+   [
+    "semantic",
+    6
+   ]
+  ]
+ },
+ "fc83708d": {
+  "query": "U7",
+  "openalex_id": "W4308292292",
+  "from": [
+   [
+    "semantic",
+    9
+   ]
+  ]
+ },
+ "ddad81a9": {
+  "query": "U7",
+  "openalex_id": "W4415269813",
+  "from": [
+   [
+    "semantic",
+    10
+   ]
+  ]
+ },
+ "d09eb26f": {
+  "query": "U7",
+  "openalex_id": "W7106481074",
+  "from": [
+   [
+    "system",
+    2
+   ]
+  ]
+ },
+ "4d4abb42": {
+  "query": "U7",
+  "openalex_id": "W7165595308",
+  "from": [
+   [
+    "system",
+    3
+   ]
+  ]
+ },
+ "29a194f4": {
+  "query": "U7",
+  "openalex_id": "W7125192761",
+  "from": [
+   [
+    "system",
+    4
+   ]
+  ]
+ },
+ "08d8a52d": {
+  "query": "U7",
+  "openalex_id": "W7163987522",
+  "from": [
+   [
+    "system",
+    5
+   ]
+  ]
+ },
+ "bfedb266": {
+  "query": "U7",
+  "openalex_id": "W7236595418",
+  "from": [
+   [
+    "system",
+    6
+   ]
+  ]
+ },
+ "61ecc444": {
+  "query": "U7",
+  "openalex_id": "W7211963042",
+  "from": [
+   [
+    "system",
+    7
+   ]
+  ]
+ },
+ "8e266b53": {
+  "query": "U7",
+  "openalex_id": "W7212390278",
+  "from": [
+   [
+    "system",
+    8
+   ]
+  ]
+ },
+ "41059a23": {
+  "query": "U7",
+  "openalex_id": "W7125520636",
+  "from": [
+   [
+    "system",
+    9
+   ]
+  ]
+ },
+ "73db8de4": {
+  "query": "U7",
+  "openalex_id": "W7172538308",
+  "from": [
+   [
+    "system",
+    10
+   ]
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "papers": 4230,
+  "units": 41919,
+  "tfidf_terms": 71540,
+  "dim": 384,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "encode_seconds": 295.4,
+  "total_seconds": 297.1
+}

@@ -1,0 +1,42 @@
+{
+  "split": "dev",
+  "settings": {
+    "w_r": 1.0,
+    "w_n": 0.3,
+    "w_d": 0.5,
+    "tau": 0.6
+  },
+  "summary": {
+    "tfidf": {
+      "n": 10.0,
+      "ILD@10": 0.37939266115427017,
+      "subdomenii": 1.5,
+      "an_median": 2024.0833333333333,
+      "sub_mediana_citari": 0.44166666666666665,
+      "relevanță_medie": 0.864001472791036,
+      "ms": 11.576978249991043,
+      "suprapunere_cu_TFIDF": 1.0
+    },
+    "semantic": {
+      "n": 10.0,
+      "ILD@10": 0.26934924349188805,
+      "subdomenii": 1.25,
+      "an_median": 2023.625,
+      "sub_mediana_citari": 0.39999999999999997,
+      "relevanță_medie": 0.954516676068306,
+      "ms": 6.111452750000505,
+      "suprapunere_cu_TFIDF": 0.27499999999999997
+    },
+    "system": {
+      "n": 10.0,
+      "ILD@10": 0.4791359181205432,
+      "subdomenii": 7.916666666666667,
+      "an_median": 2025.5833333333333,
+      "sub_mediana_citari": 0.8583333333333334,
+      "relevanță_medie": 0.8352235734462736,
+      "ms": 8.18020741669064,
+      "legatura_slaba": 0.07500000000000001,
+      "suprapunere_cu_TFIDF": 0.11666666666666665
+    }
+  }
+}

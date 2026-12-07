@@ -1,0 +1,59 @@
+{
+  "quality_before_cleaning": {
+    "xai_medical": {
+      "raw_works": 2000,
+      "usable_abstracts": 0.866,
+      "has_keywords": 0.996,
+      "has_subfield": 1.0,
+      "has_references": 0.878,
+      "has_doi": 0.944,
+      "ok": true
+    },
+    "xai_methods": {
+      "raw_works": 2000,
+      "usable_abstracts": 0.829,
+      "has_keywords": 0.998,
+      "has_subfield": 1.0,
+      "has_references": 0.904,
+      "has_doi": 0.964,
+      "ok": true
+    },
+    "xai_user": {
+      "raw_works": 2000,
+      "usable_abstracts": 0.835,
+      "has_keywords": 1.0,
+      "has_subfield": 1.0,
+      "has_references": 0.835,
+      "has_doi": 0.93,
+      "ok": true
+    }
+  },
+  "cleaning": {
+    "raw_rows": 6015,
+    "after_year_language": 6015,
+    "removed_short_abstract": 941,
+    "removed_same_work_two_themes": 775,
+    "removed_duplicates": 69,
+    "final_corpus": 4230
+  },
+  "per_theme": {
+    "xai_medical": 1705,
+    "xai_methods": 1146,
+    "xai_user": 1379
+  },
+  "top_subfields": {
+    "Artificial Intelligence": 2533,
+    "Health Information Management": 194,
+    "Computer Vision and Pattern Recognition": 157,
+    "Radiology, Nuclear Medicine and Imaging": 130,
+    "Information Systems": 86,
+    "Computer Networks and Communications": 74,
+    "Human Factors and Ergonomics": 52,
+    "Control and Systems Engineering": 49,
+    "Plant Science": 49,
+    "Cognitive Neuroscience": 48
+  },
+  "n_subfields": 145,
+  "median_citations": 7.0,
+  "median_year": 2025.0
+}
